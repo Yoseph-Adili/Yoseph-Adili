@@ -4,10 +4,10 @@
 
 <br/>
 
-<a href="https://yoseph-adili.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-yoseph--adili.pages.dev-D0391B?style=for-the-badge&labelColor=324E44" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/yoseph-adili/"><img src="https://img.shields.io/badge/LINKEDIN-yoseph--adili-324E44?style=for-the-badge&labelColor=D0391B" alt="LinkedIn" /></a>
-<a href="https://yoseph-adili.pages.dev/yoseph_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-324E44?style=for-the-badge&labelColor=D0391B" alt="CV" /></a>
-<a href="mailto:yusup.adili2001@gmail.com"><img src="https://img.shields.io/badge/MAIL-say%20hello-D0391B?style=for-the-badge&labelColor=324E44" alt="Email" /></a>
+<a href="https://yoseph-adili.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-yoseph--adili.pages.dev-D0391B?style=for-the-badge&labelColor=121C18" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/yoseph-adili/"><img src="https://img.shields.io/badge/LINKEDIN-yoseph--adili-324E44?style=for-the-badge&labelColor=121C18" alt="LinkedIn" /></a>
+<a href="https://yoseph-adili.pages.dev/yoseph_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-324E44?style=for-the-badge&labelColor=121C18" alt="CV" /></a>
+<a href="mailto:yusup.adili2001@gmail.com"><img src="https://img.shields.io/badge/MAIL-say%20hello-324E44?style=for-the-badge&labelColor=121C18" alt="Email" /></a>
 
 </div>
 
@@ -36,13 +36,9 @@ const yoseph = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,js,mysql,html,css,vue,react&perline=8" alt="Web stack" />
-<br/>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,cpp,git,linux&perline=7" alt="Other tools" />
+<img src="assets/stack.svg" width="100%" alt="Tech stack" />
 
 </div>
-
-> 17 tools, 6 fields — and counting. 🌱
 
 <br/>
 
@@ -112,10 +108,10 @@ United Coder ──► Java, core software engineering principles
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Yoseph-Adili&show_icons=true&hide_border=true&bg_color=EFE8CB&title_color=D0391B&text_color=324E44&icon_color=324E44&ring_color=D0391B&border_radius=6" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yoseph-Adili&layout=compact&hide_border=true&bg_color=EFE8CB&title_color=D0391B&text_color=324E44&border_radius=6" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Yoseph-Adili&show_icons=true&hide_border=true&bg_color=121C18&title_color=D0391B&text_color=EFE8CB&icon_color=D0391B&ring_color=D0391B&border_radius=10" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yoseph-Adili&layout=compact&hide_border=true&bg_color=121C18&title_color=D0391B&text_color=EFE8CB&border_radius=10" alt="Top languages" />
 <br/>
-<img src="https://streak-stats.demolab.com/?user=Yoseph-Adili&hide_border=true&background=EFE8CB&ring=D0391B&fire=D0391B&currStreakLabel=324E44&sideLabels=324E44&currStreakNum=324E44&sideNums=324E44&dates=324E44&border_radius=6" alt="Streak" />
+<img src="https://streak-stats.demolab.com/?user=Yoseph-Adili&hide_border=true&background=121C18&ring=D0391B&fire=D0391B&currStreakLabel=D0391B&sideLabels=EFE8CB&currStreakNum=EFE8CB&sideNums=EFE8CB&dates=EFE8CB&border_radius=10" alt="Streak" />
 
 </div>
 
