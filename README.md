@@ -42,65 +42,17 @@ const yoseph = {
 
 <br/>
 
-## `// selected work`
+## `// contributions`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧱 CleanStone</h3>
-      E-commerce platform in <b>PHP</b> with a clean layered architecture (Controller → Service → Repository), vanilla JavaScript and MySQL.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ Invent-Wipe</h3>
-      Super-admin dashboard in <b>Laravel + Blade</b> for managing users, projects, systems and disks.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗳️ Stemadvies</h3>
-      Voting-advice app: <b>C# .NET MAUI</b> (Android) with a <b>PHP + MySQL</b> back office.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 ROC-Events Pub Quiz</h3>
-      Pub-quiz desktop app in <b>C# .NET MAUI</b> with a MySQL backend.
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>⚙️ HTTP Server in C</h3>
-      An HTTP server built from scratch in <b>C</b>, with a <b>Vue 3</b> frontend — because abstractions are better when you know what's underneath.
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<div align="right"><a href="https://yoseph-adili.pages.dev/#work">→ See all projects with details</a></div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yoseph-Adili/Yoseph-Adili/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yoseph-Adili/Yoseph-Adili/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yoseph-Adili/Yoseph-Adili/output/github-snake-dark.svg" width="100%" />
+</picture>
 
-<br/>
-
-## `// how I build`
-
-| | Principle |
-|---|---|
-| `01` **Structure** | Keep business logic out of the database. Layers have clear jobs. |
-| `02` **Foundation** | Know what's under the framework. Abstractions help, they shouldn't hide the system. |
-| `03` **Simplicity** | Vanilla first, a library when it removes real complexity. |
-| `04` **Ownership** | Write it for the next developer. |
-
-<br/>
-
-## `// path`
-
-```text
-Türkiye ──► Web design & development (vocational high school) — where it started
-   │
-Netherlands ──► MBO 4 Software Development @ ROC Midden Nederland (2024 – 2027)
-   │
-Bandwerk ──► 20-week internship, Laravel app for large file uploads (FilePond + tus)
-   │
-United Coder ──► Java, core software engineering principles
-   │
-   └──► next: full-stack developer ▍
-```
+</div>
 
 <br/>
 
